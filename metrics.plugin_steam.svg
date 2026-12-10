@@ -39,7 +39,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="m.427 1.927 1.215 1.215a8.002 8.002 0 1 1-1.6 5.685.75.75 0 1 1 1.493-.154 6.5 6.5 0 1 0 1.18-4.458l1.358 1.358A.25.25 0 0 1 3.896 6H.25A.25.25 0 0 1 0 5.75V2.104a.25.25 0 0 1 .427-.177ZM7.75 4a.75.75 0 0 1 .75.75v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5A.75.75 0 0 1 7.75 4Z"/>
                             </svg>
-                            890 hours played
+                            914 hours played
                         </div>
                     </section>
                 </div>
@@ -52,9 +52,9 @@
                     </h2>
                     <div class="medias largeable-flex-wrap">
                         <div class="media largeable-width-half">
-                            <img src="data:image/jpg;base64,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" alt="" />
+                            <img src="data:image/jpg;base64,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" alt="" />
                             <div class="about">
-                                <div class="name">Insurgency: Sandstorm</div>
+                                <div class="name">Deadlock</div>
                                 <div class="infos">
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -68,7 +68,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
                                         </svg>
-                                        178 hours played
+                                        84 hours played
                                     </div>
                                 </div>
                                 <div class="infos">
@@ -76,7 +76,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
                                         </svg>
-                                        Last played on 6 Dec 2026
+                                        Last played on 10 Dec 2026
                                     </div>
                                 </div>
                                 <div class="achievements">
@@ -85,7 +85,7 @@
                                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                                 <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
                                             </svg>
-                                            0 / 35 achievements unlocked
+                                            0 / 0 achievements unlocked
                                         </div>
                                     </div>
                                 </div>
